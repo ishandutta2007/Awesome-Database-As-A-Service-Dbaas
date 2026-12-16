@@ -1,46 +1,40 @@
-# Awesome-Database-As-A-Service-Dbaas
+![Awesome Database-as-a-Service (DBaaS) Banner](./assets/banner.svg)
 
-## Top Database-as-a-Service (DBaaS) Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🗄️ Awesome Database-as-a-Service (DBaaS)
 
+## 🚀 Top Cloud & Self-Hosted Database-as-a-Service (DBaaS) Ecosystem
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Curated List of Managed Cloud Databases, SaaS Platforms & Open-Source GitHub Projects**  
 
 *Focused on Managed Cloud Databases, Self-Hosted DBaaS Control Planes, Kubernetes Database Operators, Serverless Branching Databases & High-Availability Clustering*  
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Database-as-a-Service (DBaaS)**. These tools automate database provisioning, high-availability failover, point-in-time recovery (PITR) backups, read-replica scaling, copy-on-write branching, TLS certificate rotation, and observability across PostgreSQL, MySQL, MongoDB, distributed SQL, and streaming datastores.
 
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Database-as-a-Service (DBaaS)**. These tools automate database provisioning, high-availability failover, point-in-time recovery (PITR) backups, read-replica scaling, copy-on-write branching, TLS certificate rotation, and observability across relational, document, distributed SQL, and streaming datastores.
-
-
-
-**Examples** include Oracle Database Cloud Service (OCI Base Database / Autonomous DB), Amazon RDS & Aurora, MongoDB Atlas, Google Cloud SQL & AlloyDB, Azure SQL Database, PlanetScale, Supabase, Neon, CockroachDB Cloud, and Aiven (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted DBaaS control planes & PaaS platforms (`KubeBlocks`, `Percona Everest`, `Coolify`, `Dokku`, `Supabase Self-Hosted`), production Kubernetes Database Operators (`CloudNativePG`, `Zalando Postgres Operator`, `Vitess`, `Strimzi`, `Percona Operators`), serverless & branching open-source databases (`Neon OSS`, `CockroachDB`, `YugabyteDB`, `TiDB`, `FerretDB`), and high-availability clustering engines (`Patroni`, `pgBackRest`, `PgBouncer`) — ideal for platform engineers, DBAs, and DevOps teams building internal DBaaS clouds.
-
-
+**Open-source emphasis**: Includes major active projects for self-hosted DBaaS control planes & PaaS platforms (`KubeBlocks`, `Percona Everest`, `Coolify`, `Dokku`, `Supabase`), production Kubernetes Database Operators (`CloudNativePG`, `Zalando Postgres Operator`, `Vitess`, `Strimzi`), serverless & branching open-source databases (`Neon`, `CockroachDB`, `YugabyteDB`, `TiDB`, `FerretDB`), and high-availability clustering engines (`Patroni`, `pgBackRest`, `PgBouncer`) — ideal for platform engineers, DBAs, and DevOps teams building internal DBaaS clouds.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
+## 📊 Sector Overview & Market Dynamics
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+The global **Database-as-a-Service (DBaaS)** market is estimated at **$27.1 billion to $29.5 billion in 2026** (up from ~$23.6B–$25.5B in 2025), growing at a 12%–17%+ CAGR. The sector is **highly concentrated at the top**—with hyperscalers and major platform leaders (AWS, Microsoft Azure, Google Cloud, Oracle, and MongoDB) controlling over 80% of total market share—while remaining **moderately fragmented** across specialized niches such as serverless Postgres, distributed SQL, AI/vector databases, and self-hosted Kubernetes operators.
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,124 +49,93 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Neon](https://neon.tech)** | Serverless PostgreSQL DBaaS separating storage and compute to provide scale-to-zero autoscaling, sub-second copy-on-write database branching, and instant point-in-time restore. | **$0.106/CU-hour** + $0.35/GB-mo storage (Launch usage-based, no monthly minimum) | **Free forever:** 0.5 GB storage/project, 100 CU-hours, scales to zero after 5 mins inactivity | **$1B valuation** (Acquired by Databricks, 2025) |
 | **[PlanetScale](https://planetscale.com)** | Serverless and dedicated MySQL DBaaS built on Vitess offering non-blocking schema migrations, database branching, horizontal sharding, and sub-millisecond NVMe performance. | **$5/month** (Single-node Postgres); **$15/month** (HA Postgres); **$39/month** (Vitess MySQL) | **No free tier** (hobby plan retired; minimum $5/mo paid plan required) | **~$565M valuation** (Series C) |
 
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub star count (descending):
 
-## Open-Source GitHub Projects
-
-
-
-- **[CloudNativePG](https://github.com)**  
-
-  CNCF-incubating Kubernetes operator for PostgreSQL managing the full database lifecycle—automated failover, rolling updates, WAL archiving to S3/GCS, and read replicas—without external HA tools.
-
-
-
-- **[Percona Everest](https://github.com)**  
-
-  Open-source private DBaaS platform (self-hosted RDS/Atlas alternative) providing a unified web UI and API to provision and manage PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
-
-
-
-- **[KubeBlocks](https://github.com)**  
-
-  Cloud-native open-source DBaaS control plane on Kubernetes managing production clusters, backups, scaling, and observability across 35+ database engines (PostgreSQL, MySQL, Redis, Kafka, ClickHouse, Qdrant).
-
-
-
-- **[Neon (Open-Source Serverless Postgres)](https://github.com)**  
-
-  Open-source storage engine (`Pageserver` and `Safekeepers`) written in Rust that decouples PostgreSQL storage from compute to enable copy-on-write branching and bottomless object storage.
-
-
-
-- **[Supabase (Self-Hosted Stack)](https://github.com)**  
-
+- **[Supabase (Self-Hosted Stack)](https://github.com/supabase/supabase)** <a href="https://github.com/supabase/supabase/stargazers"><img src="https://img.shields.io/github/stars/supabase/supabase?style=social&color=white" alt="GitHub stars"/></a>  
   Complete open-source Postgres platform bundling PostgreSQL, PgBouncer, PostgREST, GoTrue auth, Realtime, Storage, and Supabase Studio via Docker Compose or Kubernetes.
 
+- **[Grafana](https://github.com/grafana/grafana)** <a href="https://github.com/grafana/grafana/stargazers"><img src="https://img.shields.io/github/stars/grafana/grafana?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source observability and visualization platform for monitoring DBaaS replication lag, lock contention, cache hit ratio, and IOPS dashboards.
 
+- **[Coolify](https://github.com/coollabsio/coolify)** <a href="https://github.com/coollabsio/coolify/stargazers"><img src="https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white" alt="GitHub stars"/></a>  
+  Self-hosted PaaS platform offering one-click managed database provisioning, automated S3 backups, TLS encryption, and volume management for PostgreSQL, MySQL, MariaDB, MongoDB, and Valkey.
 
-- **[Vitess (CNCF)](https://github.com)**  
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** <a href="https://github.com/pocketbase/pocketbase/stargazers"><img src="https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source Go backend in 1 file with embedded SQLite (WAL mode), real-time subscriptions, built-in authentication, and admin dashboard UI.
 
-  CNCF-graduated database clustering and horizontal sharding system for scaling massive MySQL deployments on Kubernetes (the open-source engine powering PlanetScale and Slack).
-
-
-
-- **[Patroni (Zalando)](https://github.com)**  
-
-  Battle-tested open-source template for PostgreSQL High Availability using Python and distributed consensus stores (etcd, Consul, ZooKeeper) for automated leader election and failover.
-
-
-
-- **[Zalando Postgres Operator](https://github.com)**  
-
-  Production-proven Kubernetes operator built atop Patroni and Spilo automating PostgreSQL cluster creation, connection pooling, logical backups, and user role management.
-
-
-
-- **[FerretDB](https://github.com)**  
-
-  Open-source MongoDB-compatible document database proxy translating MongoDB wire-protocol queries into SQL executed on PostgreSQL and DocumentDB engines.
-
-
-
-- **[CockroachDB](https://github.com)** & **[YugabyteDB](https://github.com)**  
-
-  Distributed SQL databases engineered for cloud-native horizontal scalability, Raft-based fault tolerance, and multi-region ACID transactions.
-
-
-
-- **[TiDB (PingCAP)](https://github.com)**  
-
-  Open-source distributed MySQL-compatible Hybrid Transactional and Analytical Processing (HTAP) database featuring separated compute (`TiDB`), storage (`TiKV`), and columnar (`TiFlash`) tiers.
-
-
-
-- **[Coolify](https://github.com)** & **[Dokku](https://github.com)**  
-
-  Self-hosted PaaS platforms offering one-click managed database provisioning, automated S3 backups, TLS encryption, and volume management for PostgreSQL, MySQL, MariaDB, MongoDB, and Valkey.
-
-
-
-- **[Percona Operators (MongoDB, MySQL/XtraDB & PostgreSQL)](https://github.com)**  
-
-  Enterprise-grade open-source Kubernetes operators automating automated backups, point-in-time recovery, PMM monitoring, and zero-downtime upgrades.
-
-
-
-- **[pgBackRest](https://github.com)** & **[Barman](https://github.com)**  
-
-  Reliable, high-performance PostgreSQL backup and disaster-recovery managers supporting parallel S3/GCS/Azure streaming, incremental/differential backups, and PITR.
-
-
-
-- **[PgBouncer](https://github.com)** & **[PgCat (Instacart)](https://github.com)**  
-
-  Lightweight, high-throughput PostgreSQL connection poolers supporting transaction pooling, read-replica load balancing, and sharding for serverless and high-concurrency workloads.
-
-
-
-- **[Appwrite](https://github.com)** & **[PocketBase](https://github.com)**  
-
-  Self-hosted Backend-as-a-Service platforms combining managed document/SQL databases, real-time APIs, authentication, and web admin consoles out of the box.
-
-
-
-- **[MinIO](https://github.com)**  
-
+- **[MinIO](https://github.com/minio/minio)** <a href="https://github.com/minio/minio/stargazers"><img src="https://img.shields.io/github/stars/minio/minio?style=social&color=white" alt="GitHub stars"/></a>  
   High-performance Kubernetes-native S3-compatible object storage serving as the durable backup, WAL archive, and tiered cold-storage target for self-hosted DBaaS clusters.
 
+- **[Appwrite](https://github.com/appwrite/appwrite)** <a href="https://github.com/appwrite/appwrite/stargazers"><img src="https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white" alt="GitHub stars"/></a>  
+  Self-hosted Backend-as-a-Service platform combining managed document/SQL databases, real-time APIs, authentication, and web admin consoles out of the box.
 
+- **[TiDB (PingCAP)](https://github.com/pingcap/tidb)** <a href="https://github.com/pingcap/tidb/stargazers"><img src="https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source distributed MySQL-compatible Hybrid Transactional and Analytical Processing (HTAP) database featuring separated compute (`TiDB`), storage (`TiKV`), and columnar (`TiFlash`) tiers.
 
-### Additional Strong Open-Source Options
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** <a href="https://github.com/cockroachdb/cockroach/stargazers"><img src="https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white" alt="GitHub stars"/></a>  
+  Distributed SQL database engineered for cloud-native horizontal scalability, Raft-based fault tolerance, and multi-region ACID transactions.
 
+- **[Dokku](https://github.com/dokku/dokku)** <a href="https://github.com/dokku/dokku/stargazers"><img src="https://img.shields.io/github/stars/dokku/dokku?style=social&color=white" alt="GitHub stars"/></a>  
+  Docker-powered mini-Heroku PaaS supporting plugin-based provisioning and linking for PostgreSQL, MySQL, MongoDB, and Redis.
 
+- **[Neon (Open-Source Serverless Postgres)](https://github.com/neondatabase/neon)** <a href="https://github.com/neondatabase/neon/stargazers"><img src="https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source storage engine (`Pageserver` and `Safekeepers`) written in Rust that decouples PostgreSQL storage from compute to enable copy-on-write branching and bottomless object storage.
 
-- **[Prometheus Postgres Exporter](https://github.com)** + **[Grafana](https://github.com)** for full-stack DBaaS replication lag, lock contention, cache hit ratio, and IOPS dashboards.
+- **[Vitess (CNCF)](https://github.com/vitessio/vitess)** <a href="https://github.com/vitessio/vitess/stargazers"><img src="https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF-graduated database clustering and horizontal sharding system for scaling massive MySQL deployments on Kubernetes (the open-source engine powering PlanetScale and Slack).
 
-- **[Teleport](https://github.com)** and **[OpenBao](https://github.com)** for zero-trust database access, short-lived certificates, and dynamic database credential rotation.
+- **[Teleport](https://github.com/gravitational/teleport)** <a href="https://github.com/gravitational/teleport/stargazers"><img src="https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white" alt="GitHub stars"/></a>  
+  Zero-trust database access plane providing short-lived certificates, identity-based RBAC, and session recording for PostgreSQL, MySQL, MongoDB, and Redis.
 
-- **[CloudBeaver](https://github.com)** and **[pgAdmin 4](https://github.com)** for browser-based SQL consoles embedded inside internal DBaaS portals.
+- **[FerretDB](https://github.com/FerretDB/FerretDB)** <a href="https://github.com/FerretDB/FerretDB/stargazers"><img src="https://img.shields.io/github/stars/FerretDB/FerretDB?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source MongoDB-compatible document database proxy translating MongoDB wire-protocol queries into SQL executed on PostgreSQL and DocumentDB engines.
 
-- **[Strimzi](https://github.com)** and **[Valkey Operator](https://github.com)** for extending internal DBaaS platforms with managed Apache Kafka streaming and Valkey caching.
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** <a href="https://github.com/yugabyte/yugabyte-db/stargazers"><img src="https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white" alt="GitHub stars"/></a>  
+  PostgreSQL-compatible distributed SQL database built for high-performance, cloud-native, multi-region transactional workloads.
 
-- Many community **Crossplane Database Compositions** allowing developers to self-service provision cloud RDS or Kubernetes database clusters via `kubectl apply`.
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** <a href="https://github.com/cloudnative-pg/cloudnative-pg/stargazers"><img src="https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF-incubating Kubernetes operator for PostgreSQL managing the full database lifecycle—automated failover, rolling updates, WAL archiving to S3/GCS, and read replicas—without external HA tools.
+
+- **[OpenBao](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source secrets management platform (Linux Foundation fork of Vault) for dynamic database credential rotation and encryption-as-a-service.
+
+- **[Patroni (Zalando)](https://github.com/zalando/patroni)** <a href="https://github.com/zalando/patroni/stargazers"><img src="https://img.shields.io/github/stars/zalando/patroni?style=social&color=white" alt="GitHub stars"/></a>  
+  Battle-tested open-source template for PostgreSQL High Availability using Python and distributed consensus stores (etcd, Consul, ZooKeeper) for automated leader election and failover.
+
+- **[Strimzi](https://github.com/strimzi/strimzi-kafka-operator)** <a href="https://github.com/strimzi/strimzi-kafka-operator/stargazers"><img src="https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF-incubating Kubernetes operator for running Apache Kafka clusters, MirrorMaker, and Kafka Connect as part of an internal streaming DBaaS.
+
+- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** <a href="https://github.com/zalando/postgres-operator/stargazers"><img src="https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white" alt="GitHub stars"/></a>  
+  Production-proven Kubernetes operator built atop Patroni and Spilo automating PostgreSQL cluster creation, connection pooling, logical backups, and user role management.
+
+- **[CloudBeaver](https://github.com/dbeaver/cloudbeaver)** <a href="https://github.com/dbeaver/cloudbeaver/stargazers"><img src="https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white" alt="GitHub stars"/></a>  
+  Lightweight web-based SQL database manager and query console ideal for embedding inside internal DBaaS portals.
+
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** <a href="https://github.com/pgbackrest/pgbackrest/stargazers"><img src="https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white" alt="GitHub stars"/></a>  
+  Reliable, high-performance PostgreSQL backup and disaster-recovery manager supporting parallel S3/GCS/Azure streaming, incremental/differential backups, and PITR.
+
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** <a href="https://github.com/pgbouncer/pgbouncer/stargazers"><img src="https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white" alt="GitHub stars"/></a>  
+  Lightweight, high-throughput PostgreSQL connection pooler supporting transaction pooling and low-overhead connection multiplexing.
+
+- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** <a href="https://github.com/apecloud/kubeblocks/stargazers"><img src="https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white" alt="GitHub stars"/></a>  
+  Cloud-native open-source DBaaS control plane on Kubernetes managing production clusters, backups, scaling, and observability across 35+ database engines (PostgreSQL, MySQL, Redis, Kafka, ClickHouse, Qdrant).
+
+- **[Percona Everest](https://github.com/percona/everest)** <a href="https://github.com/percona/everest/stargazers"><img src="https://img.shields.io/github/stars/percona/everest?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source private DBaaS platform (self-hosted RDS/Atlas alternative) providing a unified web UI and API to provision and manage PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-As-A-Service-Dbaas&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-As-A-Service-Dbaas&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Database-as-a-Service (DBaaS)**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new DBaaS tools
+- 📢 **Share** it with your engineering, DevOps, and DBA teams
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#090d1a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Behind Foreground) -->
+  <circle cx="220" cy="120" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="120;160;120" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="240" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;190;240" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Behind Foreground) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <path d="M 60 290 Q 300 240 600 290 T 1140 270" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 70 Q 350 110 650 65 T 1140 85" stroke="#a78bfa" stroke-opacity="0.2" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating Nodes (Edges Only, Never Covering Center Text) -->
+  <g fill="#38bdf8" fill-opacity="0.5">
+    <circle cx="110" cy="85" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="95" r="4" fill="#a78bfa">
+      <animate attributeName="r" values="3;6;3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="140" cy="275" r="3.5" fill="#34d399">
+      <animate attributeName="r" values="2.5;5.5;2.5" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="265" r="4">
+      <animate attributeName="r" values="3;6;3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Backdrop for Crisp Contrast -->
+  <rect x="140" y="90" width="920" height="180" rx="14" fill="#0b1021" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <text x="600" y="162" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">
+    Awesome Database-as-a-Service (DBaaS)
+  </text>
+  <text x="600" y="205" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+    Managed Cloud Databases, Self-Hosted Control Planes &amp; Kubernetes Operators
+  </text>
+  <text x="600" y="242" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#38bdf8" letter-spacing="1.5">
+    POSTGRESQL • MYSQL • MONGODB • DISTRIBUTED SQL • SERVERLESS BRANCHING
+  </text>
+</svg>
