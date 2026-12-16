@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Amazon RDS & Amazon Aurora](https://amazon.com)**  
-
-  Managed cloud relational database service supporting PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, and cloud-native Aurora with Multi-AZ failover and automated backups.
-
-
-
-- **[MongoDB Atlas](https://mongodb.com)**  
-
-  Multi-cloud developer data platform delivering automated MongoDB clusters, global sharding, vector search, time-series collections, and continuous point-in-time recovery.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Open-source Firebase alternative and managed PostgreSQL DBaaS uniting dedicated Postgres instances, instant REST/GraphQL APIs, authentication, storage, and database branching.
-
-
-
-- **[Neon](https://neon.tech)**  
-
-  Serverless PostgreSQL DBaaS separating storage and compute to provide scale-to-zero autoscaling, sub-second copy-on-write database branching, and instant point-in-time restore.
-
-
-
-- **[Google Cloud SQL & AlloyDB](https://google.com)**  
-
-  Fully managed PostgreSQL, MySQL, and SQL Server service alongside AlloyDB's high-throughput, AI-accelerated PostgreSQL-compatible cloud database engine.
-
-
-
-- **[Oracle Database Cloud Service (OCI Autonomous & Base DB)](https://oracle.com)**  
-
-  Enterprise cloud database platform featuring self-driving Autonomous Database patching/tuning, Exadata Cloud infrastructure, and Oracle Database@AWS/Azure/Google Cloud.
-
-
-
-- **[Microsoft Azure SQL Database & Cosmos DB](https://microsoft.com)**  
-
-  Managed intelligent SQL Server cloud database with elastic pools and hyperscale storage, paired with globally distributed multi-model Azure Cosmos DB.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Serverless and dedicated MySQL DBaaS built on Vitess offering non-blocking schema migrations, database branching, horizontal sharding, and sub-millisecond NVMe performance.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Managed distributed SQL DBaaS delivering survivability across availability zones and regions with PostgreSQL wire compatibility and automated multi-region data placement.
-
-
-
-- **[Aiven](https://aiven.io)**  
-
-  Multi-cloud managed open-source data platform offering hosted PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, OpenSearch, and Dragonfly across AWS, GCP, and Azure.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Microsoft Azure SQL Database & Cosmos DB](https://microsoft.com)** | Managed intelligent SQL Server cloud database with elastic pools and hyperscale storage, paired with globally distributed multi-model Azure Cosmos DB. | **$5/month** (Azure SQL S0 10 DTU) | **Free forever:** 100,000 vCore seconds/mo, 32 GB data & 32 GB backup storage (up to 10 databases/subscription) | **~$3T+ market cap** (Microsoft) |
+| **[Amazon RDS & Amazon Aurora](https://amazon.com)** | Managed cloud relational database service supporting PostgreSQL, MySQL, MariaDB, Oracle, SQL Server, and cloud-native Aurora with Multi-AZ failover and automated backups. | **$0.016/hour** (~$12/mo for `db.t3.micro`/`db.t4g.micro` + $0.115/GB-mo storage) | **12-month free tier:** 750 hrs/mo Single-AZ micro instance, 20 GB SSD storage, 20 GB backup storage | **~$2.3T+ market cap** (Amazon) |
+| **[Google Cloud SQL & AlloyDB](https://google.com)** | Fully managed PostgreSQL, MySQL, and SQL Server service alongside AlloyDB's high-throughput, AI-accelerated PostgreSQL-compatible cloud database engine. | **$0.04/vCPU-hour** + $0.007/GB-hr RAM + $0.17/GB-mo SSD | **90-day free trial:** $300 in free Google Cloud credits (no permanent always-free tier) | **~$2.2T+ market cap** (Alphabet / Google) |
+| **[Oracle Database Cloud Service (OCI Autonomous & Base DB)](https://oracle.com)** | Enterprise cloud database platform featuring self-driving Autonomous Database patching/tuning, Exadata Cloud infrastructure, and Oracle Database@AWS/Azure/Google Cloud. | **$0.0807/ECPU-hour** (JSON/APEX; min 2 ECPUs) or **$0.336/ECPU-hour** (ATP/Lakehouse) | **Always Free:** 2 Autonomous DB instances, 20 GB storage each, 1 OCPU equiv (pauses after 7 days inactivity) | **~$450B+ market cap** (Oracle) |
+| **[MongoDB Atlas](https://mongodb.com)** | Multi-cloud developer data platform delivering automated MongoDB clusters, global sharding, vector search, time-series collections, and continuous point-in-time recovery. | **$8/month** (Flex tier, $0.011/hr base, capped at $30/mo); **$57/month** (M10 dedicated) | **Free forever (M0):** 512 MB storage, shared RAM/vCPU, no automated backups | **~$20B+ market cap** (MongoDB) |
+| **[Supabase](https://supabase.com)** | Open-source Firebase alternative and managed PostgreSQL DBaaS uniting dedicated Postgres instances, instant REST/GraphQL APIs, authentication, storage, and database branching. | **$25/month** (Pro plan, includes $10 compute credit & 8 GB DB) | **Free forever:** 500 MB DB, 2 active projects, 50K MAUs, 1 GB file storage (pauses after 7 days inactivity) | **~$10.5B–$11B valuation** (Series F, 2026) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Managed distributed SQL DBaaS delivering survivability across availability zones and regions with PostgreSQL wire compatibility and automated multi-region data placement. | **$0.20/1M RUs** + $0.50/GiB-mo (Basic pay-as-you-go beyond free allowance) | **Free forever:** $15/mo credit covering 50M Request Units (RUs) and 10 GiB storage/month | **$5B valuation** (Series F) |
+| **[Aiven](https://aiven.io)** | Multi-cloud managed open-source data platform offering hosted PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, OpenSearch, and Dragonfly across AWS, GCP, and Azure. | **$5/month** (Developer plan, 1 CPU / 1 GB RAM / 8 GB storage); **$75/month** (Startup) | **Free forever:** 1 VM, 1 CPU, 1 GB RAM, 1 GB storage (powers off after prolonged inactivity) | **$3B valuation** (Series D) |
+| **[Neon](https://neon.tech)** | Serverless PostgreSQL DBaaS separating storage and compute to provide scale-to-zero autoscaling, sub-second copy-on-write database branching, and instant point-in-time restore. | **$0.106/CU-hour** + $0.35/GB-mo storage (Launch usage-based, no monthly minimum) | **Free forever:** 0.5 GB storage/project, 100 CU-hours, scales to zero after 5 mins inactivity | **$1B valuation** (Acquired by Databricks, 2025) |
+| **[PlanetScale](https://planetscale.com)** | Serverless and dedicated MySQL DBaaS built on Vitess offering non-blocking schema migrations, database branching, horizontal sharding, and sub-millisecond NVMe performance. | **$5/month** (Single-node Postgres); **$15/month** (HA Postgres); **$39/month** (Vitess MySQL) | **No free tier** (hobby plan retired; minimum $5/mo paid plan required) | **~$565M valuation** (Series C) |
 
 
 
